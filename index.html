@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1b0a12">
+  <meta name="description" content="点击细细查看">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="琛对柒炽热的心">
+  <meta property="og:description" content="点击细细查看">
+  <meta property="og:url" content="https://gaashjc.github.io/heart-for-qi/">
+  <meta property="og:image" content="https://gaashjc.github.io/heart-for-qi/preview/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>琛对柒炽热的心</title>
+  <link rel="stylesheet" href="./assets/fonts/fonts.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <canvas id="scene" aria-label="琛对柒炽热的心"></canvas>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="overlay">
+    <header class="hero-head" id="heroHead">
+      <h1 class="title" id="title">琛对柒炽热的心</h1>
+      <div class="ornament" aria-hidden="true">
+        <span></span><i></i><span></span>
+      </div>
+    </header>
+
+    <div class="cta-wrap" id="ctaWrap">
+      <button class="enter-btn" id="enterBtn" type="button">点击细细查看</button>
+    </div>
+  </div>
+
+  <div class="curtain" id="curtain" aria-hidden="true"></div>
+
+  <script src="./lib/three.min.js"></script>
+  <script src="./lib/shaders/CopyShader.js"></script>
+  <script src="./lib/shaders/LuminosityHighPassShader.js"></script>
+  <script src="./lib/shaders/GammaCorrectionShader.js"></script>
+  <script src="./lib/postprocessing/EffectComposer.js"></script>
+  <script src="./lib/postprocessing/RenderPass.js"></script>
+  <script src="./lib/postprocessing/ShaderPass.js"></script>
+  <script src="./lib/postprocessing/MaskPass.js"></script>
+  <script src="./lib/postprocessing/UnrealBloomPass.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
